@@ -1,0 +1,361 @@
+---
+title: "Assignment 3"
+format: html
+editor: visual
+---
+
+## Forum Discussion Summary
+
+**1. Data Analytics Solutions and Project Execution**
+
+The ETW2001 Team recently attended an insightful session delivered by professionals from Ernst & Young (EY), Schneider, and other leading industry players. The main focus of the talk revolved around how data analytics is being leveraged in professional settings, with concrete examples that illustrated the balance between automation and manual processes.
+
+-   Audit Collaboration: The speakers highlighted that automation is not meant to replace traditional audit procedures, but to enhance them. For example, they emphasized the value of using scripts to reconcile dividend income by scanning raw audit files and flagging discrepancies. The aim was to reach a point of "zero variance" between what is expected and what is reported. This hybrid approach---manual plus automated---was shown to reduce human error and save time.
+
+-   Refinitiv Integration: Another key improvement discussed was the incorporation of Refinitiv APIs into analytics pipelines. This integration helps teams retrieve live financial data automatically and update internal databases instantly, eliminating the dependency on outdated spreadsheets. This change allows more flexibility and faster, data-driven decisions.
+
+-   Data Bisnetization: The professionals introduced a term called "bisnetization," a proprietary method of restructuring diverse data into a standardized, auditor-friendly format. It involves aligning data schemas, validating types, and tagging data lineage clearly. This process speeds up audits and enhances the usability of data.
+
+-   Enhanced User Experience: Delivering insights isn't just about accuracy---it's also about presentation. Teams focused on designing dashboards that are visually intuitive and interactive. Features like drill-down capability and contextual notes make it easier for end users to interpret results and take action confidently.
+
+**2. Collaboration Dynamics and HR Trends**
+
+This part of the session addressed how technical teams can better collaborate with non-technical departments, and how HR practices are evolving to meet the demands of a data-driven workforce.
+
+-   Bridging Audit and Technology: There's often tension when audit professionals, who are meticulous and detail-focused, work with technology teams aiming for speed and scalability. A solution proposed was to appoint 'bridge personnel' who can communicate in both technical and audit languages, serving as interpreters to facilitate mutual understanding.
+
+-   Supportive Organizational Culture: Leadership buy-in is critical for successful collaboration. Organizations that promote cross-functional projects from the top down create safer environments for innovation and experimentation. In fact, embedding collaboration metrics into employee evaluations helps foster a more cooperative work culture.
+
+-   Evolving Business Analyst Profiles: HR experts shared that business analyst roles are changing. Analysts are moving beyond descriptive reporting ("what happened") toward more complex tasks like forecasting outcomes and recommending actions. Today's analysts are also expected to be storytellers who present insights in engaging and understandable ways.
+
+-   Adaptability and AI Collaboration: With AI increasingly part of the workflow, the ability to guide AI tools, verify AI-generated insights, and ensure data ethics is becoming essential. Hiring managers look for people who are not just technically skilled but also open-minded and adaptable.
+
+**3. Tools, Platforms, and Technological Trends**
+
+The speakers gave an overview of tools commonly used in analytics, as well as upcoming trends in the tech space.
+
+-   Python: Still the dominant language for data science, Python's ecosystem allows fast development. But true expertise goes beyond basic usage---it involves writing clean, modular code and implementing strong testing practices.
+
+-   "Atkin" Platform: This proprietary tool was praised for its built-in analytics and statistical capabilities. However, its closed nature makes it difficult to adapt for specialized needs. The team debated whether to keep pushing for flexibility or to explore open-source alternatives.
+
+-   Power BI: Referred to as Power 85 in the talk, this tool enables users---especially those without coding skills---to create interactive dashboards. While it has a drag-and-drop interface, more complex tasks still require language skills like DAX.
+
+-   Human-Centered Outputs: Across the board, the trend is to shift away from raw machine learning outputs toward narratives and dashboards that are meaningful to business users. This user-first mindset is changing how data teams approach visualization and reporting.
+
+**4. Career Development, Skill Gaps, and Professional Growth**
+
+In this segment, the discussion focused on career progression and the most common skill gaps seen in job candidates.
+
+-   Critical Success Factors: Good analysts need access to the right data at the right time. They must also interpret that data from different business perspectives---financial, strategic, and operational.
+
+-   Machine Learning Applications: As machine learning becomes more mainstream, it's being applied to problems like pricing optimization. Analysts who know how to build models and explain their predictions (e.g., using SHAP values) are highly sought after.
+
+-   Identified Skill Gaps:
+
+\- Problem Solving: Many new analysts struggle with vague, open-ended problems that mirror real business challenges.
+
+\- Tool Proficiency vs. Impact: Mastering tools isn't enough; analysts must show how their work translates to business value.
+
+\- Communication: Analysts often have difficulty summarizing technical insights in language business teams can use.
+
+\- Cross-Functional Collaboration: Working across departments like marketing or legal requires empathy and domain knowledge.
+
+-   Recommendations:
+
+\- Learn Python and SQL thoroughly; then go deep into a niche like NLP or time series forecasting.
+
+\- Practice real-world case studies through specialized courses or simulations.
+
+\- Take part in company certifications like the VAGate Token to build institutional knowledge.
+
+\- Find mentors and attend peer forums to grow through shared experience.
+
+**5. Leadership, Adaptability, and Future Outlook**
+
+The session wrapped up with key insights on leadership and future-readiness in the analytics field.
+
+-   Continuous Learning: Great leaders encourage ongoing education, including attending conferences and organizing internal innovation sprints.
+
+-   Industry Immersion: To provide relevant insights, analysts need to understand the market, customers, and regulations of the industries they serve.
+
+-   Adaptability: With new tools and methods constantly emerging, analytics teams must remain agile. Embracing change and experimentation is now part of the job.
+
+-   Building the Right Mindset: Staying flexible is like maintaining physical fitness---it requires regular attention. Keeping up with trends and having frequent learning moments can make adaptability a habit.
+
+-   Strategic Thinking: Leaders should be able to envision how data and AI will impact their organization in 3 to 5 years. This big-picture thinking ensures that short-term efforts support long-term goals.
+
+**6. Conclusion**
+
+The session provided the ETW2001 Team with a well-rounded view of modern data analytics. From refining audit processes and real-time data integration to human-centered design and the growing demand for soft skills, it became clear that data analytics is no longer a purely technical field.
+
+The future belongs to analysts who can think strategically, collaborate across disciplines, and communicate clearly. Building a culture of continuous learning, adaptability, and purpose-driven leadership will be key to staying ahead in the data-driven world.
+
+# **Assignment Tasks:**
+
+## **1. Article Selection**
+
+We selected a Bloomberg article (<https://www.removepaywall.com/search?url=https://www.bloomberg.com/news/articles/2025-03-31/hooters-files-bankruptcy-in-texas-as-brand-mulls-turnaround-plan>) that was published on **March 31, 2025**, titled *"Hooters Files Bankruptcy in Texas as Brand Mulls Turnaround Plan."*
+
+The article directly reports on Hooters' recent **Chapter 11 bankruptcy filing**, which highlights clear key business challenges such as high debt burden, declining customer traffic, outdated brand positioning, and cost pressures.
+
+## **2. Problem Identification**
+
+**Our Company's Situation:\
+**Hooters of America filed for Chapter 11 bankruptcy protection in the Northern District of Texas on March 31, 2025. This is for them to reorganize their finances while still staying open because they have been struggling with extreme cash shortage, meaning they haven't had the money needed to properly invest in their restaurants. Hooters then arranged for a \$40 million in special financing, with the \$35 million of it being new money to help with keeping things running. Hooters also reported having assets and liabilities in the \$50-100 million range and stating how they're selling 151 company-owned locations to a founder-backed group of franchisees.
+
+#### **Key Business Challenges**
+
+**a. Liquidity Crisis & High Debt Burden**
+
+-   Hooters did not have any borrowing capacity or cash reserve to finance normal maintenance, upgrades, or working capital needs, with liabilities and assets worth \$100 million each.
+
+-   The \$376 million total debt burden, including lease responsibilities, required the company's Chapter 11 to avoid creditor action and preserve operations.
+
+**b. Rising Costs from Inflation**
+
+-   Inflation made everything including food and staff wages more expensive, which also then squeezed profit margins in an already slow-growing market for them.
+
+-   Minimum wages were also rising aside from the continued supply chain issues which made costs unpredictable and harder to stick to budgets.
+
+**c. Reduced Consumer Demand**
+
+-   The post-pandemic situation led to many customers shifting to quicker dining options or food deliveries, leaving sit-down restaurants like Hooters with decreasing traffic and demand.
+
+-   The economic pressures and challenges after the pandemic were also impacting how most people were cutting back on unnecessary spending at restaurants, hence the lower sales and reduced table turns across Hooters locations.
+
+**d. Shortfalls in Operational and Brand Positioning**
+
+-   At that time, many of Hooters' restaurants were still behind in keeping up with the digital shift towards ordering/delivery services as the customers' tastes were evolving.
+
+-   The "Hooters" image which once stood out, has now become a barrier to growth in today's healthier and more family-oriented markets, the company now sees the need to evolve its image to suit the changing consumer preferences and liking.
+
+**e. Dependence on Corporate-Sponsored Websites**
+
+-   Unlike its franchised locations, the 151 company-owned restaurants come with high fixed costs---such as leases, payroll, and upkeep. These costs ended up limiting the company's flexibility and increased financial pressure.
+
+**Conclusion:**
+
+Overall, the mix of internal problems and tough market conditions created a cash-flow dilemma that Hooters couldn't overcome, in the end they filed for bankruptcy as a way to regroup financially and shift towards a founder-driven, franchise-oriented turnaround approach.
+
+## **3. Dataset Selection**
+
+To analyze challenges similar to those faced by Hooters, we selected a dataset from Macrotrends (<https://www.macrotrends.net/stocks/charts/RRGB/red-robin-gourmet-burgers/stock-price-history>) that covers the historical stock price of Red Robin Gourmet Burgers (RRGB) from 2002 to 2025.
+
+Red Robin operates in the same casual dining niche and faces similar issues such as declining traffic, cost pressures, and brand repositioning challenges. This dataset includes annual stock price data, recording the average price, high, low, open, and close, which provides insights into investor sentiment, company performance trends, and market volatility over the years. It supports business decision-making by helping us show how Red Robin's value was affected by its operational and strategic challenges---offering useful comparisons that can shed light on Hooters' current situation.
+
+## **4. Data Analysis**
+
+```{r}
+# install.packages("tidyverse")  # if not already installed
+library(tidyverse)
+library(lubridate)
+library(scales)
+library(viridis)
+
+# 1. Read in the data (skip the first 14 lines of attribution)
+df <- read_csv(
+  "MacroTrends_Data_Download_RRGB.csv",
+  skip = 14,
+  col_types = cols(
+    date   = col_date(format = ""),
+    open   = col_double(),
+    high   = col_double(),
+    low    = col_double(),
+    close  = col_double(),
+    volume = col_double()
+  )
+)
+
+# 2. Extract year, filter out 2002
+df <- df %>%
+  mutate(Year = year(date)) %>%
+  filter(Year > 2002)
+
+# 3. Compute annual summary
+annual <- df %>%
+  arrange(date) %>%
+  group_by(Year) %>%
+  summarise(
+    AveragePrice     = mean(close, na.rm = TRUE),
+    YearOpen         = first(open),
+    YearHigh         = max(high, na.rm = TRUE),
+    YearLow          = min(low,  na.rm = TRUE),
+    YearClose        = last(close),
+    TotalVolume     = sum(volume, na.rm = TRUE),
+    Volatility      = YearHigh - YearLow,
+    .groups = "drop"
+  ) %>%
+  arrange(Year) %>%
+  mutate(
+    AnnualPctChange = (YearClose / lag(YearClose) - 1) * 100
+  )
+
+# 4. View the result
+print(annual)
+```
+
+### 1. Reduced Consumer Demand
+
+To examine the reduced consumer demand, we use Red Robin's **annual average closing stock price** as a proxy for overall business health and market condition.
+
+```{r}
+# 1. Reduced consumer demand  
+ggplot(annual, aes(Year, AveragePrice)) +
+  geom_line(color = "dodgerblue", size = 1.2) +
+  geom_point(color = "navy") +
+  labs(
+    title = "Trend in Annual Average Closing Price",
+    y = "Average Close ($)", x = "Year"
+  ) +
+  scale_y_continuous(labels = dollar_format()) +
+  theme_minimal()
+```
+
+Explanation:
+
+This chart helps us visualize how investor sentiment, as well as customer demand, has changed over time:
+
+-   **Downward trends** suggest eroding investor confidence, and in other words, falling consumer traffic and revenue, reflecting weaker demand for sit-down dining.
+
+-   **Flat or stagnant periods** indicate a lack of growth and the business isn't growing, aligning with industry trends at the time where diners are shifting towards fast-casual or delivery options.
+
+-   **Sharp dips**, such as during 2020--2021, correspond to external shocks like the pandemic, which significantly disrupted in-person dining. This highlights how sensitive sit-down restaurants are to broader economic or health-related shocks.
+
+In short, a falling or flat trend in the average closing price is a clear, data-driven reflection of reduced consumer demand for sit-down restaurants like Hooters (or in our dataset, Red Robin).
+
+### 2. Liquidity Crisis & High Debt Burden
+
+In order to illustrate the liquidity stress and debt pressure, we analyze the **year-over-year % change in Red Robin's closing stock price**, it is a very useful signal of how consistently the business generates cash and maintains investor confidence.
+
+```{r}
+# 2. Liquidity Crisis & High Debt Burden
+annual %>%
+  filter(Year > 2002, !is.na(AnnualPctChange)) %>%
+  ggplot(aes(x = Year, y = AnnualPctChange, fill = AnnualPctChange)) +
+    geom_col(show.legend = FALSE) +
+    scale_fill_gradient2(
+      low = "firebrick", high = "forestgreen", 
+      midpoint = 0, space = "Lab"
+    ) +
+    geom_hline(yintercept = 0, color = "black", linetype = "dashed") +
+    labs(
+      title = "Annual % Change in Closing Price (Excl. 2002)",
+      y     = "Change",
+      x     = "Year"
+    ) +
+  scale_y_continuous(labels = percent_format(scale = 1)) +
+  theme_minimal()
+```
+
+Explanation:
+
+This bar chart reflects how well the company is performing financially from year to year:
+
+-   **Sustained negative returns** (multiple bars below zero) indicate consistent value loss with the stock closing lower at year-end than it did a year earlier, translating to the the company struggling to generate internal cash and meet its financial obligations without external financing.
+
+-   **Low positive returns** suggest marginal profitability. In an industry where restaurants must continually reinvest in remodels, kitchen equipment, and point-of-sale technology, tiny returns aren't enough to reinvest or reduce debt.
+
+-   **Volatility** with big sharp swings up and down show again how sensitive the business is to external cost pressures and demand shocks. That roller-coaster makes it hard to plan for debt payments, maintenance, or upgrades.
+
+-   **Multi-year downtrends** also correlate with the buildup of unpaid bills and strained lines of credit, while the lack of smooth growth shows the company isn't self-financing its operations; each rough patch forces it to borrow expensive DIP ("debtor-in-possession") loans or seek new equity just to keep going.
+
+A pattern of declining or erratic returns supports the conclusion that Hooters, or Red Robin, faced a cash crunch. This chart translates the balance-sheet drama of the \$376 M in debt (near-zero borrowing capacity) into a market view: investors were steadily losing faith in Hooters' ability to generate the cash needed for day-to-day survival.
+
+### 3. Inflation-Driven Cost Press
+
+To visualize cost pressure and margin strain, we calculate **price volatility** each year as the difference between the annual high and low stock prices. This clearly explains how unpredictable and unstable costs such as food, labor, and supply chain inputs, have become.
+
+```{r}
+# 3. Inflation-driven cost pressure (compute Volatility on the fly)
+annual <- annual %>%
+  mutate(Volatility = YearHigh - YearLow)
+
+ggplot(annual, aes(Year, Volatility)) +
+  geom_area(fill = "tomato", alpha = 0.6) +
+  geom_line(color = "firebrick", size = 1.2) +
+  labs(
+    title = "Annual Intraday Price Range (Volatility)",
+    y = "High - Low Difference", x = "Year"
+  ) +
+  scale_y_continuous(labels = dollar_format()) +
+  theme_minimal()
+```
+
+Explanation:\
+\
+The chart effectively captures how big the intraday swings have been each year, to read that:
+
+-   **Rising volatility** reflects an increasing cost uncertainty which is likely driven by inflation, wage hikes, and supply disruptions.
+
+-   **Spikes in specific years** will often align with known inflation surges, those peaks map directly to times when restaurant margins were under the most strain.
+
+-   **Sustained high volatility** means these cost shocks weren't isolated. That kind of volatility puts serious pressure on the company, and long-term instability made budgeting, planning, and investment increasingly difficult.
+
+This volatility trend highlights how inflation has eroded profitability and increased financial risk. The bigger and more sustained those annual intraday ranges are, the more profit margins were compressed, thus setting the stage for the liquidity crisis that led to Chapter 11.
+
+### 4. Correlation of Cost Shocks and Returns
+
+To test whether cost instability is linked to poor returns, we plot **volatility** against **annual % change in closing price**. This helps evaluate whether unpredictable costs translate into declining investor returns.
+
+```{r}
+# 4. Scatterplot of Volatility vs Annual % Change
+annual %>%
+  filter(!is.na(Volatility), !is.na(AnnualPctChange),
+         is.finite(Volatility), is.finite(AnnualPctChange)) %>%
+    ggplot(aes(x = Volatility, y = AnnualPctChange)) +
+      geom_point(size = 2) +
+      geom_smooth(method = "lm", se = FALSE, linetype = "dashed", color = "steelblue") +
+      labs(
+        title = "Correlation of Cost Pressure and Annual Returns",
+        subtitle = paste0("Pearson’s r = ",
+                          round(cor(annual$Volatility,
+                                    annual$AnnualPctChange,
+                                    use = "complete.obs"), 2)),
+        x = "Volatility (High - Low Difference)",
+        y = "Annual % Change in Closing Price"
+      ) +
+      scale_x_continuous(labels = dollar_format()) +
+      scale_y_continuous(labels = percent_format(scale = 1)) +
+      theme_minimal()
+```
+
+Explanation:
+
+When we examine the scatterplot:
+
+-   **Negative correlation** means higher cost unpredictability and weaker stock performance. Just like customers reacting to rising menu prices or inconsistent service, investors respond to cost risk by pulling back, leading to falling share prices.
+
+-   **A rising and sustained volatility line** means unpredictable costs have become the new normal. Increased price swings reflect growing instability in food, labor, and supply costs. When this happens year after year, again, it makes budgeting, planning, and even keeping restaurants running much harder. That kind of environment is one of the key pressures that pushed Hooters toward Chapter 11.
+
+-   **A spike in trading volume** means investors are reacting to bad news or uncertainty. Big jumps often line up with cost shocks or poor returns, clear signs of market concern. Sustained high volume shows the market sees deeper, long-term issues with operations or brand direction.
+
+The correlation confirms that inflation and input cost volatility didn't just hurt their margins, they also damaged investor confidence and return potential, reinforcing the case for restructuring their brand.
+
+### 5. Reduced Traffic & Operational Shortfalls
+
+To capture investor sentiment---analogous to customer traffic---we plot **total annual trading volume**. Spikes in trading volume often reflect panic or concern, while quiet years suggest relative stability or confidence.
+
+```{r}
+# 5. Reduced traffic / operational headwinds (total volume proxy)
+ggplot(annual, aes(Year, TotalVolume, fill = as.factor(Year))) +
+  geom_col(show.legend = FALSE) +
+  scale_fill_viridis_d() +
+  labs(
+    title = "Total Annual Trading Volume",
+    y = "Volume (in millions)", x = "Year"
+  ) +
+  scale_y_continuous(labels = label_number(scale = 1e-6, suffix = "M")) +
+  theme_minimal()
+```
+
+Explanation:\
+\
+When we look at the **Total Annual Trading Volume** chart, we're effectively reading investor "traffic patterns":
+
+-   **Volume spikes** tend to match years of major cost pressures or return declines, showing when investors lost confidence.
+
+-   **Sustained high volume** indicates long-term concern about the company's direction, strategy, or brand positioning, and signals ongoing anxiety rather than a one-off panic.
+
+-   **Lower volume periods** may represent temporary recovery or investor patience, similar to a restaurant bounce-back after a revamp.
+
+All in all, investor trading behaviour mirrors the same concerns that drive customers away. Hooters' operational and brand missteps didn't just hurt traffic, they also shook the market's confidence, ultimately leading to the Chapter 11 filing.
